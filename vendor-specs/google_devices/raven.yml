@@ -3323,10 +3323,17 @@ proprietary/product/etc/CarrierSettings/zain_sa.pb: a2b05806f9d422ca069462e700c5
 proprietary/product/etc/CarrierSettings/zeop_re.pb: 258b245847c19f1fbf9091e8f0c7525da4f3c55df7f2bf863efbb81773d41ef5
 proprietary/product/etc/CarrierSettings/zong_pk.pb: a0ebeab61cc1a8e8345853c27bd13dccc2ad49820a0903d145cb37c430067f0b
 proprietary/product/etc/CarrierSettings/ztar_us.pb: 1d13d40172309c5d2e83b8c1d1cc0144336d747dcdac7051dd4c88012a959833
+proprietary/product/etc/ambient: dir
+proprietary/product/etc/ambient/matcher_tah.leveldb: b6b2c2a50dd2d1c95b83af8f05cc4c7b0f6077cf03e5f2f46f34a0e457c682e8
 proprietary/product/etc/felica: dir
 proprietary/product/etc/felica/common.cfg: 70ab268cd0e165e2328d101a38feb733913fb7050b6123e1d927500fce9bf0ee
 proprietary/product/etc/felica/mfm.cfg: cf887c8633e196aeec9ee649f3890aa68166357ab9140af9f82f1a16d2f4d39e
 proprietary/product/etc/felica/mfs.cfg: 93593e0f727e11f0c13ec36f475d8eef3894d3e9be2fca299f7adb5e22399d2e
+proprietary/product/etc/firmware: dir
+proprietary/product/etc/firmware/music_detector.descriptor: bfe6e9ffe376dd093066a4e6318dd2f9190e6703ea9fff4e6649f04202d8ccf4
+proprietary/product/etc/firmware/music_detector.sound_model: bf10bc0f13d3462ef0510d10becd009e3d833f168faf5f82eefd9b5a961a6ac3
+proprietary/product/etc/firmware/music_detector.sound_model_2: 7a86281a6deed41095ffb85088255f813bae9adbbc890d7eadb36865297a31bb
+proprietary/product/etc/firmware/music_detector.sound_model_tflite: bf10bc0f13d3462ef0510d10becd009e3d833f168faf5f82eefd9b5a961a6ac3
 proprietary/product/etc/libnfc-nci.conf: c46e6479afc9f5a7eee85a418378831a9696da269fe5136f7245909932dfd98b
 proprietary/product/lib: dir
 proprietary/product/lib/libdmengine.so: c81738123bc136e32e356434e94bfa4bbbb5e4ba0b9be1d7784d7a7bd04088e1
@@ -5524,7 +5531,7 @@ proprietary/vendor_ramdisk/lib/firmware/drv2624.bin: 6f2fc984f141b6fbbe740c69682
 proprietary/vendor_ramdisk/system: dir
 proprietary/vendor_ramdisk/system/etc: dir
 proprietary/vendor_ramdisk/system/etc/fstab.gs101: 492ee89dd2bc92c428740612f0219a5d5611207bfb736d1228b631a8310b2953
-raven.mk: 21ff8bbe6e18a65cdb14a69fba4851b798c219735129492bb78a2d36c50577c0
+raven.mk: 86a672db44967ab93310ed7028f3ea9b08af323720936503251bd2e060898459
 sepolicy: dir
 sepolicy/product: dir
 sepolicy/product/private: dir
@@ -5999,7 +6006,7 @@ sysconfig/vendor/permissions/handheld_core_hardware.xml: 66cb9ca7add1df0d291e097
 sysconfig/vendor/permissions/vendor.android.hardware.camera.preview-dis.xml: 2d3bbe40336a58b6ce38a2093695c5ca95db40e6a8203223951408647abc54ba
 sysprop: dir
 sysprop/product.prop: 1d78b737b1be3eaa3ca76231a4be05a506a38600b968755ed7a2359ba65bd554
-sysprop/system_ext.prop: 0edea4b06dc375aa3b8a3c05de71899ebcecfe02539e831e53d431d190aa718a
+sysprop/system_ext.prop: 833f2fc2549112432ac7cdbe26a9122849fe6befd07da488fac1d397ccf08a14
 sysprop/vendor.prop: 6117c361555056560706ea9d31a2c5a3f10654ac9553b7302bc9a7afba599455
 vintf: dir
 vintf/product: dir
